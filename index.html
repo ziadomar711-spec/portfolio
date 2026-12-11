@@ -286,6 +286,104 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border
 .hero h1 .ch,.hero .lede{transform:none;opacity:1}
 .stmt .w{opacity:1}
 }
+.grain{display:none}
+
+/* case four: Army Gym */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.stats div{padding:22px 18px 18px 0;border-bottom:1px solid var(--line)}
+.stats b{display:block;font-family:Gloock,serif;font-weight:400;font-size:clamp(34px,3.8vw,56px);line-height:1;color:var(--acc);white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.stats span{display:block;font-size:15px;margin:10px 0 4px;color:var(--ink)}
+.stats p{color:var(--mute);font-size:13px;margin:0;padding-inline-end:12px}
+.rate{display:grid;gap:8px}
+.rate .r{display:grid;grid-template-columns:minmax(90px,9em) minmax(0,1fr) 3.2em;gap:14px;align-items:center;font-size:15px}
+.rate .bar{height:30px;background:color-mix(in srgb,var(--ink) 6%,transparent);position:relative;overflow:hidden}
+.rate .bar i{position:absolute;inset-block:0;inset-inline-start:0;width:0;background:color-mix(in srgb,var(--ink) 30%,transparent);transition:width 1.6s var(--ease);display:flex;align-items:center;padding-inline-start:10px;font-style:normal;font-size:13px;color:var(--ink);white-space:nowrap}
+.rate.in .bar i{width:var(--w)}
+.rate .r.me{color:var(--acc);font-weight:600}
+.rate .r.me .bar i{background:var(--acc);color:#fff}
+.rate .sc{font-family:Gloock,serif;font-size:20px;text-align:end;direction:ltr}
+.gaps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gap{border:1px solid var(--line);padding:26px;position:relative;overflow:hidden;transition:border-color .4s}
+.gap:hover{border-color:var(--acc)}
+.gap::before{content:"";position:absolute;inset-block-start:0;inset-inline-start:0;height:2px;width:0;background:var(--acc);transition:width .9s var(--ease)}
+.gap:hover::before{width:100%}
+.gap h4{font-family:Gloock,serif;font-weight:400;font-size:26px;color:var(--ink);margin-bottom:10px}
+.gap p{color:var(--mute);font-size:15px;margin:0 0 12px}
+.gap .do{color:var(--ink);font-size:15px;margin:0}
+.gap .do b{color:var(--acc);font-weight:600}
+.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5vw}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{border:1px solid var(--line);padding:10px 16px;font-size:16px;border-radius:40px;position:relative}
+.chips.yes span{border-color:color-mix(in srgb,var(--acc) 60%,transparent)}
+.chips.no span{color:var(--mute)}
+.chips.no span::after{content:"";position:absolute;inset-inline-start:10px;inset-inline-end:10px;top:50%;height:1.5px;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.chips.no.in span::after{transform:scaleX(1)}
+.chips.no.in span:nth-child(2)::after{transition-delay:.1s}.chips.no.in span:nth-child(3)::after{transition-delay:.2s}.chips.no.in span:nth-child(4)::after{transition-delay:.3s}.chips.no.in span:nth-child(5)::after{transition-delay:.4s}.chips.no.in span:nth-child(6)::after{transition-delay:.5s}.chips.no.in span:nth-child(7)::after{transition-delay:.6s}
+.logos{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+.logos figure{margin:0;display:grid;place-items:center;aspect-ratio:1;padding:12%;position:relative}
+.logos figure img{width:100%;height:100%;object-fit:contain;transition:transform 1s var(--ease)}
+.logos figure:hover img{transform:scale(1.05) rotate(-3deg)}
+.logos figcaption{position:absolute;inset-inline-start:14px;bottom:10px;font-size:13px}
+.agsw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:14px}
+.agsw div{padding:14px;min-height:110px;display:flex;flex-direction:column;justify-content:flex-end;font-size:14px;border:1px solid rgba(255,255,255,.08)}
+.agsw b{font-family:Gloock,serif;font-weight:400;font-size:20px}
+.agsw code{font:12px Manrope,sans-serif;opacity:.8;direction:ltr}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative;padding-top:40px}
+.chain::before{content:"";position:absolute;top:13px;inset-inline:0;height:2px;background:var(--line)}
+.chain .tok{position:absolute;top:6px;inset-inline-start:0;width:16px;height:16px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 25%,transparent);opacity:0}
+.chain.in .tok{opacity:1;animation:tok 5s var(--ease) infinite}
+@keyframes tok{0%{inset-inline-start:0}22%{inset-inline-start:calc(20% + 0px)}24%{inset-inline-start:20%}44%{inset-inline-start:40%}64%{inset-inline-start:60%}84%{inset-inline-start:calc(100% - 16px)}100%{inset-inline-start:calc(100% - 16px)}}
+.chain div{padding-inline-end:16px}
+.chain b{display:block;font-family:Gloock,serif;font-weight:400;font-size:clamp(24px,2.6vw,36px);color:var(--ink);margin-bottom:6px}
+.chain p{color:var(--mute);font-size:14px;margin:0}
+.chain div:nth-child(3) b{color:var(--acc)}
+.tgt{width:100%;border-collapse:collapse;font-size:15px;margin-top:40px}
+.tgt th,.tgt td{padding:14px 10px;border-top:1px solid var(--line);text-align:end;white-space:nowrap}
+.tgt th:first-child,.tgt td:first-child{text-align:start;white-space:normal}
+.tgt th{color:var(--mute);font-weight:500;font-size:13px}
+.tgt td{font-family:Gloock,serif;font-size:24px}
+.tgt td:first-child{font-family:inherit;font-size:15px}
+.tgt tr:first-child+tr td:not(:first-child){color:var(--acc)}
+.deck{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.deck img{width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 20px 40px -20px #000;transition:transform .8s var(--ease)}
+.deck img:hover{transform:translateY(-6px) scale(1.02)}
+.pc img[src*="ag-logo"]{object-fit:contain;background:#0A0B0F;padding:8%}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.gaps,.words{grid-template-columns:minmax(0,1fr)}.logos{grid-template-columns:repeat(3,minmax(0,1fr))}.agsw{grid-template-columns:repeat(3,minmax(0,1fr))}.chain{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:0}.chain::before,.chain .tok{display:none}.deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.tgt td{font-size:18px}.tgt th,.tgt td{padding:10px 6px}.rate .r{grid-template-columns:minmax(0,7em) minmax(0,1fr) 2.6em;gap:8px;font-size:14px}}
+.tgt td:not(:first-child),.tgt th:not(:first-child){direction:ltr;unicode-bidi:isolate}
+
+/* LENOR brand */
+nav{mix-blend-mode:normal;color:var(--ink);background:linear-gradient(to bottom,var(--bg) 35%,transparent);transition:background-color 1.1s}
+nav .mk{display:flex;align-items:center;gap:10px}
+nav .mk img{display:block;width:auto}
+nav .mk .m{height:32px}
+nav .mk .w{height:14px}
+.hn{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px)}
+.hmark{height:clamp(130px,17vw,270px);width:auto;flex:none;opacity:0;transform:translateY(40px) rotate(-14deg) scale(.85);transition:opacity 1.2s var(--ease) .15s,transform 1.6s var(--ease) .15s;filter:drop-shadow(0 24px 40px rgba(110,60,255,.35))}
+.go .hmark{opacity:1;transform:none;animation:hfloat 6s ease-in-out 1.8s infinite}
+@keyframes hfloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(2deg)}}
+.hn h1{margin:0}
+.mq{display:grid;gap:14px}
+.mq .tr2{font-size:clamp(20px,2.4vw,32px);color:var(--mute)}
+.mq .tr2 span::after{width:8px;height:8px;background:#7b3cff}
+.mq .tr2 b{font-weight:400;color:var(--ink)}
+@media(max-width:600px){.hn{gap:12px}.hmark{height:110px}nav .mk .m{height:26px}nav .mk .w{height:11px}}
+.mq .tr{width:max-content}
+.mq .tr span{flex:none;white-space:nowrap}
+.hn h1{font-size:clamp(50px,7.2vw,118px)}
+.hmark{height:clamp(110px,13vw,210px)}
+.mq .tr2 span{gap:0}
+.mq .tr2 span::after{margin-inline-start:40px}
+
+/* LENOR colours on the opening */
+:root{--bg:#120a3c}
+.lhero{position:relative;background:radial-gradient(60% 70% at 12% 30%,rgba(26,110,255,.55),transparent 70%),radial-gradient(55% 65% at 88% 75%,rgba(205,40,255,.42),transparent 70%),linear-gradient(135deg,#0a1a5c 0%,#1b0d52 50%,#3a0b5e 100%)}
+.lhero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:160px;background:linear-gradient(to bottom,transparent,#120a3c);pointer-events:none}
+.lhero .wrap{z-index:1}
+.lmeth{background:linear-gradient(180deg,#120a3c 0%,#120a3c 55%,#0b0a09 100%)}
+.mq{background:#120a3c}
+#ld .h{background:linear-gradient(135deg,#0a1a5c,#2a0b5e)}
+.lhero .facts{border-color:rgba(201,182,255,.25)}
 </style>
 </head>
 <body>
@@ -294,23 +392,24 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border
 <div class="cur" id="cur"></div><div class="ring" id="ring"><span>View</span></div>
 
 <nav>
-  <a class="mk" href="#top" data-scr>Z.A.B</a>
+  <a class="mk" href="#top" data-scr aria-label="LENOR"><img class="m" src="lenor-mark.png" alt=""><img class="w" src="lenor-word.png" alt="LENOR"></a>
   <ul>
     <li class="hide"><a href="#method" data-scr>Method</a></li>
     <li class="mo"><a href="#bintaj" data-scr>Work</a></li>
     <li class="hide"><a href="#bintaj" data-scr>Bin Taj</a></li>
     <li class="hide"><a href="#linkvalue" data-scr>LinkValue</a></li>
     <li class="hide"><a href="#exotic" data-scr>Exotic Corner</a></li>
+    <li class="hide"><a href="#armygym" data-scr>Army Gym</a></li>
     <li><a href="#contact" data-scr>Contact</a></li>
     <li><a href="ar.html" lang="ar" style="font-family:'IBM Plex Sans Arabic',sans-serif">عربي</a></li>
   </ul>
 </nav>
 
 <main id="top">
-<section class="band" data-bg="#0b0a09" data-acc="#e9e2d4">
+<section class="band lhero" data-bg="#120a3c" data-acc="#c9b6ff">
  <div class="wrap hero">
   <div>
-   <h1 id="name"><span class="ln">Ziad Adel</span><span class="ln">Bayoumi</span></h1>
+   <div class="hn"><img class="hmark" src="lenor-mark.png" alt="LENOR logo"><h1 id="name"><span class="ln">Ziad Adel</span><span class="ln">Bayoumi</span></h1></div>
    <p class="lede">Marketing strategist from Cairo. I take a brand from what already exists to a plan it can act on: audit, colour system, positioning, audience, content and the first ninety days.</p>
    <div class="facts rv">
     <div><b>BBA Marketing</b>Badr University in Cairo, 2026</div>
@@ -322,9 +421,9 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border
  </div>
 </section>
 
-<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+<div class="mq" aria-hidden="true"><div class="tr" id="mq"></div><div class="tr tr2" id="mq2"></div></div>
 
-<section class="band" id="method" data-bg="#0b0a09" data-acc="#e9e2d4">
+<section class="band lmeth" id="method" data-bg="#120a3c" data-acc="#c9b6ff">
  <div class="wrap meth">
   <div class="rv">
    <h2>Six moves, in this order.</h2>
@@ -600,10 +699,155 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border
  </div>
 </section>
 
+<!-- ============ ARMY GYM ============ -->
+<section class="band room" id="armygym" data-bg="#0A0B0F" data-acc="#EA2F40">
+ <div class="ghost" data-px=".25">آرمي جيم</div>
+ <div class="wrap">
+  <div class="intro">
+   <div class="rv">
+    <div class="kick">Case four · a 24/7 gym in El Shourouk</div>
+    <h2 class="big">Open every hour. One team.</h2>
+   </div>
+   <div class="rv">
+    <figure class="logo" style="background:#0A0B0F"><img src="ag-logo.png" alt="Army Gym logo" data-lb style="object-fit:contain;padding:8%"></figure>
+    <p>Army Gym is open around the clock, runs a separate women's section with female coaches, and sits on the 4th floor of Paradise Mall. None of that was visible online. The strategy makes it visible, then turns every post into one action: message the word ARMY on WhatsApp.</p>
+   </div>
+  </div>
+
+  <div class="sub" style="margin-top:0">
+   <p class="tag rv">Positioning</p>
+   <p class="stmt" data-scrub>The gym that is open every hour, where every man and every woman trains under a real coach, as one team.</p>
+   <div class="rules">
+    <div class="rv"><h4>Open every hour</h4><p>24/7 is real and checkable. It answers shift workers, students and late trainers.</p></div>
+    <div class="rv"><h4>Men and women, each with their coaches</h4><p>A separate women's section, 8 AM to 3 PM, with female coaches. Stated once, shown often.</p></div>
+    <div class="rv"><h4>A real coach, one team</h4><p>A coach who knows your name, and members who share one spirit.</p></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">Where the gym stood.</h3>
+   <div class="stats rv">
+    <div><b data-n="427">0</b><span>Instagram followers</span><p>100 posts. The main stage today.</p></div>
+    <div><b data-n="4.0" data-dec="1">0</b><span>Google rating</span><p>From 68 reviews, 11 of them one-star.</p></div>
+    <div><b>24/7</b><span>Open hours</span><p>Men 3 PM to 8 AM, women 8 AM to 3 PM.</p></div>
+    <div><b data-n="0">0</b><span>TikTok accounts</span><p>YouTube inactive, Facebook mostly silent.</p></div>
+   </div>
+   <h3 class="rv" style="margin-top:56px">And the market around it.</h3>
+   <div class="stats rv">
+    <div><b data-n="1.2" data-dec="1" data-pre="US$" data-suf="B">0</b><span>Egypt fitness market, 2025</span><p>70 to 80% held by local gyms.</p></div>
+    <div><b data-n="57.5" data-dec="1" data-suf="M">0</b><span>Egyptian adults on TikTok</span><p>The largest platform, and the gym had no account.</p></div>
+    <div><b data-n="95857">0</b><span>El Shourouk population</span><p>Roughly 39,000 adults aged 18 to 44.</p></div>
+    <div><b data-n="9.6" data-dec="1" data-suf="%">0</b><span>Leave in month 2</span><p>The steepest drop of a member's first year, globally.</p></div>
+   </div>
+  </div>
+
+  <div class="sub two">
+   <div class="rv">
+    <h3>Eight gyms, one city.</h3>
+    <p class="mute" style="max-width:30em">Google rating on the right, number of reviews in the bar. Army Gym holds 68 of 1,331 reviews in the listing, about 5%. The average of the other seven is 4.2.</p>
+    <p class="mute" style="font-size:13px">Source: one public directory listing, not a full census.</p>
+   </div>
+   <div class="rate rv">
+<div class="r"><span>Snap Fitness</span><div class="bar"><i style="--w:96%">428</i></div><span class="sc">4.8</span></div>
+<div class="r"><span>Muscle GYM</span><div class="bar"><i style="--w:34%">152</i></div><span class="sc">4.4</span></div>
+<div class="r"><span>Oxfit</span><div class="bar"><i style="--w:10%">47</i></div><span class="sc">4.4</span></div>
+<div class="r"><span>Iron Gym</span><div class="bar"><i style="--w:15%">67</i></div><span class="sc">4.1</span></div>
+<div class="r me"><span>Army Gym</span><div class="bar"><i style="--w:15%">68</i></div><span class="sc">4.0</span></div>
+<div class="r"><span>Daddy Gym</span><div class="bar"><i style="--w:22%">99</i></div><span class="sc">4.0</span></div>
+<div class="r"><span>Raw Gym</span><div class="bar"><i style="--w:100%">448</i></div><span class="sc">4.0</span></div>
+<div class="r"><span>Rise</span><div class="bar"><i style="--w:6%">22</i></div><span class="sc">3.8</span></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">Four gaps, four answers.</h3>
+   <div class="gaps">
+    <div class="gap rv"><h4>The proof gap</h4><p>68 reviews against 448 and 428. People cannot see the gym working.</p><p class="do"><b>We do:</b> show people, floor and members every week, and ask for a review after day 30.</p></div>
+    <div class="gap rv"><h4>The edges nobody sees</h4><p>Open 24/7 and a women's section with female coaches. Neither appeared online.</p><p class="do"><b>We do:</b> make both the first thing a stranger learns.</p></div>
+    <div class="gap rv"><h4>Trust in the floor</h4><p>11 one-star reviews, with maintenance as a recurring topic.</p><p class="do"><b>We do:</b> show daily checks, a clear way to report a fault, and reply to every review within 48 hours.</p></div>
+    <div class="gap rv"><h4>Silent channels</h4><p>No TikTok while TikTok reaches 57.5M Egyptian adults.</p><p class="do"><b>We do:</b> Instagram as home, TikTok from week 2, Facebook repeating the same posts.</p></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">Who to go after, in order.</h3>
+   <div class="cards">
+    <div class="card rv"><span class="r">Weeks 1 to 4</span><h4>Neighbours and mall regulars</h4><p>Nearest and cheapest to reach. They build the proof the other two groups need. Message: real coaches, one spirit.</p></div>
+    <div class="card rv"><span class="r">Weeks 3 to 8</span><h4>Women, 8 AM to 3 PM</h4><p>The strongest difference, under its own name: ARMY Ladies, every Wednesday. Message: your room, your coaches, your pace.</p></div>
+    <div class="card rv"><span class="r">Weeks 5 to 12</span><h4>People on odd hours</h4><p>Shift workers, students, late trainers, reached through TikTok and night footage. Message: open 24/7.</p></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">A voice like the senior coach.</h3>
+   <p class="mute rv" style="max-width:46em;margin-top:-8px">Warm, direct, strong, fair. Calm, honest about what works, and never shouts at a beginner. The old slogan "No Excuses" was retired: it shames the member who is trying.</p>
+   <div class="words">
+    <div class="rv"><p class="tag">Words we use</p><div class="chips yes"><span>come in</span><span>start</span><span>with you</span><span>your coach</span><span>team</span><span>ready</span><span>every hour</span></div></div>
+    <div><p class="tag rv">Words we avoid</p><div class="chips no rv"><span>cheap</span><span>discount</span><span>offer</span><span>no excuses</span><span>beast</span><span>war</span><span>money</span></div></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">The mark, redrawn clean.</h3>
+   <p class="mute rv" style="max-width:46em;margin-top:-8px">The fist on a barbell the gym already used, inside one closed ring: everyone inside is inside together. The red glow is gone so the edge stays clean on any background. Red is the only accent.</p>
+   <div class="logos rv">
+    <figure style="background:#0A0B0F"><img src="ag-logo.png" alt="Army Gym primary mark" data-lb><figcaption class="mute">Primary</figcaption></figure>
+    <figure style="background:#13161B"><img src="ag-logo-white.png" alt="Army Gym one-colour white mark" data-lb><figcaption class="mute">One colour, white</figcaption></figure>
+    <figure style="background:#F4F6FA"><img src="ag-logo-black.png" alt="Army Gym one-colour black mark" data-lb><figcaption style="color:#59616F">One colour, black</figcaption></figure>
+   </div>
+   <div class="agsw rv">
+    <div style="background:#EA2F40;color:#fff"><b>Ring red</b><code>#EA2F40</code></div>
+    <div style="background:#0A0B0F;color:#F4F6FA"><b>Ink black</b><code>#0A0B0F</code></div>
+    <div style="background:#13161B;color:#F4F6FA"><b>Panel</b><code>#13161B</code></div>
+    <div style="background:#F4F6FA;color:#0A0B0F"><b>White</b><code>#F4F6FA</code></div>
+    <div style="background:linear-gradient(160deg,#FFFFFF,#9DA6AF,#59616F);color:#0A0B0F"><b>Chrome</b><code>#FFF · #9DA6AF · #59616F</code></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">From a post to a subscription.</h3>
+   <div class="chain rv"><span class="tok"></span>
+    <div><b>See</b><p>a post or a video</p></div>
+    <div><b>Message</b><p>the word ARMY on WhatsApp</p></div>
+    <div><b>Tour</b><p>a coach shows the floor</p></div>
+    <div><b>Join</b><p>chooses a plan, no pressure</p></div>
+    <div><b>Stay</b><p>check-ins at week 1, 4 and 8</p></div>
+   </div>
+   <div class="scroll rv"><table class="tgt">
+    <tr><th></th><th>Month 1</th><th>Month 2</th><th>Month 3</th></tr>
+    <tr><td>New members</td><td>10</td><td>20</td><td>30</td></tr>
+    <tr><td>Tours needed</td><td>30</td><td>60</td><td>90</td></tr>
+    <tr><td>Enquiries needed</td><td>60</td><td>120</td><td>180</td></tr>
+    <tr><td>New Google reviews, cumulative</td><td>+5</td><td>+15</td><td>+30</td></tr>
+   </table></div>
+   <p class="note">Proposed starting targets, not promises. The chain assumes half of enquiries take a tour and a third of tours join, and is recalculated once Day 0 numbers exist.</p>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">Twelve weeks, three moves.</h3>
+   <div class="tl rv"><div class="bar"></div>
+    <div class="ph"><small>Month 1</small><h4>Show who we are</h4><ul><li>One shoot day feeds about 30 clips.</li><li>Relaunch reel, coach spotlights, a night floor tour.</li><li>New profile, WhatsApp with the word ARMY, TikTok from week 2.</li><li>Reply to every review within 48 hours.</li></ul></div>
+    <div class="ph"><small>Month 2</small><h4>Prove it</h4><ul><li>Member stories, only with consent and only what is true.</li><li>The daily equipment check on camera.</li><li>A coach tip each week, then a 30-day starter challenge.</li></ul></div>
+    <div class="ph"><small>Month 3</small><h4>Invite everyone</h4><ul><li>Training-partner posts and an ARMY Ladies month.</li><li>Real challenge results and 30 and 90-visit shout-outs.</li><li>Compare every number with Day 0 and plan the next quarter.</li></ul></div>
+   </div>
+  </div>
+
+  <div class="sub">
+   <h3 class="rv">Pages from the deck.</h3>
+   <div class="deck rv">
+    <img src="ag-deck-cover.jpg" alt="Army Gym strategy deck cover" data-lb loading="lazy">
+    <img src="ag-deck-mark.jpg" alt="Deck page: the mark" data-lb loading="lazy">
+    <img src="ag-deck-profile.jpg" alt="Deck page: type and the Instagram profile" data-lb loading="lazy">
+    <img src="ag-deck-ladies.jpg" alt="Deck page: ARMY Ladies" data-lb loading="lazy">
+   </div>
+  </div>
+ </div>
+</section>
+
 <!-- ============ SKILLS + CONTACT ============ -->
 <section class="band" data-bg="#0b0a09" data-acc="#e9e2d4">
  <div class="wrap">
-  <h3 class="rv" style="max-width:18ch">What the three cases show.</h3>
+  <h3 class="rv" style="max-width:18ch">What the four cases show.</h3>
   <div class="sk">
    <div class="rv"><b>Brand audit</b><p>Reading an identity for what works, what needs repair, and what to leave alone.</p></div>
    <div class="rv"><b>Colour systems</b><p>Values sampled from the artwork, roles per colour, contrast measured.</p></div>
@@ -646,11 +890,14 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 
 /* data */
-const pile=[['bt-pouch','Bin Taj','#bintaj'],['lv-3','LinkValue','#linkvalue'],['ez-chameleon','Exotic Corner','#exotic'],['bt-dark','Bin Taj','#bintaj'],['ez-begonia','Exotic Corner','#exotic'],['lv-1','LinkValue','#linkvalue']];
-const pos=[[2,8,-9,.5],[50,2,6,.8],[28,30,-2,1.2],[4,52,5,.7],[54,46,-6,1],[30,60,3,1.5]];
-$('#pile').innerHTML=pile.map((p,i)=>`<a class="pc" href="${p[2]}" data-scr data-d="${pos[i][3]}" style="left:${pos[i][0]}%;top:${pos[i][1]}%;--r:${pos[i][2]}deg;transform:translate(0,120vh) rotate(${pos[i][2]*3}deg)"><img src="${p[0]}.jpg" alt="${p[1]} work"><i>${p[1]}</i></a>`).join('');
+const pile=[['bt-pouch','Bin Taj','#bintaj'],['lv-3','LinkValue','#linkvalue'],['ez-chameleon','Exotic Corner','#exotic'],['bt-dark','Bin Taj','#bintaj'],['ez-begonia','Exotic Corner','#exotic'],['lv-1','LinkValue','#linkvalue'],['ag-logo','Army Gym','#armygym']];
+const pos=[[2,8,-9,.5],[50,2,6,.8],[28,30,-2,1.2],[4,52,5,.7],[54,46,-6,1],[30,60,3,1.5],[52,22,8,1.1]];
+$('#pile').innerHTML=pile.map((p,i)=>`<a class="pc" href="${p[2]}" data-scr data-d="${pos[i][3]}" style="left:${pos[i][0]}%;top:${pos[i][1]}%;--r:${pos[i][2]}deg;transform:translate(0,120vh) rotate(${pos[i][2]*3}deg)"><img src="${p[0]}.${p[0].startsWith('ag')?'png':'jpg'}" alt="${p[1]} work"><i>${p[1]}</i></a>`).join('');
 
-const words=['Brand audit','Colour systems','Positioning','Audience','Content systems','Ninety-day plans','Measurement'];
+const words=['Video editing', 'Media buying', 'Graphic design', 'Motion graphics', 'AI videos and films', 'Voice-over', '3-month plans', 'Reels', 'Posting', 'Carousels'];
+const etypes=['Medical', 'Educational', 'Automotive', 'Documentary', 'Commercial', 'Real estate', 'Food', 'Fashion and beauty', 'Event and wedding', 'YouTube', 'Podcast', 'Corporate', 'Music clip', 'Sports', 'Product', 'Travel'];
+const ehalf=etypes.map(w=>`<span><b>${w}</b>&nbsp;video editing</span>`).join('');
+document.getElementById('mq2').innerHTML=ehalf+ehalf;
 const half=words.map(w=>`<span>${w}</span>`).join('');
 $('#mq').innerHTML=half+half;
 
@@ -697,8 +944,8 @@ const roomIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){do
 $$('[data-bg]').forEach(s=>roomIO.observe(s));
 
 function count(el){if(el.dataset.c)return;el.dataset.c=1;const n=+el.dataset.n,d=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'';
- if(RM){el.textContent=pre+n.toFixed(d)+suf;return}
- const t0=performance.now(),D=1600;const f=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,4);el.textContent=pre+(n*e).toFixed(d)+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+ if(RM){el.textContent=pre+n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+suf;return}
+ const t0=performance.now(),D=1600;const f=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,4);el.textContent=pre+(n*e).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 
 /* cursor */
 const cur=$('#cur'),ring=$('#ring');let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
@@ -721,6 +968,7 @@ $('#lbx').addEventListener('click',close);lb.addEventListener('click',e=>{if(e.t
 addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 
 /* scroll loop */
+const mq2=$('#mq2');let mqx2=null;
 const mq=$('#mq'),hz=$('#hz'),tk=$('#tk'),pg=$('#pg'),ghosts=$$('.ghost'),scr=$$('[data-scrub]'),pcs=$$('.pc'),pileEl=$('#pile');
 let last=scrollY,vel=0,mqx=0,pmx=0,pmy=0;
 const wide=()=>innerWidth>900;
@@ -734,6 +982,7 @@ function loop(){
  rx+=(mx-rx)*.16;ry+=(my-ry)*.16;ring.style.transform=`translate(${rx}px,${ry}px)`;
  if(!RM){
   mqx-=.6+Math.abs(vel)*.25;const hw=mq.scrollWidth/2;if(-mqx>hw)mqx+=hw;mq.style.transform=`translateX(${mqx}px) skewX(${Math.max(-8,Math.min(8,-vel*.3))}deg)`;
+  {const hw2=mq2.scrollWidth/2;if(mqx2===null)mqx2=-hw2;mqx2+=.5+Math.abs(vel)*.2;if(mqx2>0)mqx2-=hw2;mq2.style.transform=`translateX(${mqx2}px) skewX(${Math.max(-8,Math.min(8,vel*.3))}deg)`;}
   ghosts.forEach(g=>{const r=g.parentElement.getBoundingClientRect();g.style.transform=`translateX(${(r.top)*+g.dataset.px}px)`});
   pcs.forEach(c=>{if(!c.dataset.ok)return;const d=+c.dataset.d;c.style.transition='transform .9s cubic-bezier(.16,1,.3,1)';c.style.transform=`translate(${pmx*40*d}px,${pmy*40*d-y*.08*d}px) rotate(${c.style.getPropertyValue('--r')})`});
  }
